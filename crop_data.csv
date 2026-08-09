@@ -1,0 +1,26 @@
+SeasonCode,Season,LandType,Temperature,Rainfall,Humidity,Crop,Soil,WaterRequirement,Fertilizer,Irrigation,GrowthDuration,ExpectedYield,BestMonth
+0,Summer,Garden,35,60,55,Tomato,Loamy,Medium,NPK,Sprinkler,90-110 days,20-25 tons/acre,July
+0,Summer,Garden,34,55,50,Chili,Loamy,Medium,Potash + NPK,Drip,150-180 days,10-12 quintal/acre,June
+0,Summer,Garden,33,65,55,Brinjal,Loamy,Medium,NPK,Drip,150-180 days,25-30 tons/acre,June
+0,Summer,Garden,32,60,50,LadiesFinger,Loamy,Medium,NPK,Drip,60-70 days,10-12 tons/acre,June
+
+0,Summer,LargeLand,36,50,55,Cotton,Red,Medium,Urea + DAP,Drip,160-180 days,20-25 quintal/acre,June
+0,Summer,LargeLand,38,40,45,Groundnut,Sandy,Low,Gypsum + NPK,Drip,90-110 days,12-15 quintal/acre,June-July
+0,Summer,LargeLand,35,45,50,Maize,Loamy,Medium,NPK,Drip,100-110 days,20-25 quintal/acre,June
+0,Summer,LargeLand,37,40,45,Sunflower,Loamy,Medium,NPK,Drip,90-100 days,10-12 quintal/acre,June
+
+1,Monsoon,Garden,28,190,70,Tomato,Loamy,Medium,NPK,Sprinkler,90-110 days,20-25 tons/acre,July
+1,Monsoon,Garden,29,180,75,Spinach,Loamy,Medium,NPK,Sprinkler,30-40 days,5-6 tons/acre,July
+1,Monsoon,Garden,30,170,70,Coriander,Loamy,Low,FYM,Rainfed,35-40 days,3-4 tons/acre,July
+
+1,Monsoon,LargeLand,30,250,85,Paddy,Clay,High,Urea + DAP,Flood,120-140 days,25-30 quintal/acre,July
+1,Monsoon,LargeLand,31,240,80,Sugarcane,Loamy,High,NPK + FYM,Drip,300-360 days,40-50 tons/acre,January
+1,Monsoon,LargeLand,32,200,75,Maize,Loamy,Medium,NPK,Drip,100-110 days,20-25 quintal/acre,June-July
+
+2,Winter,Garden,24,85,60,Brinjal,Loamy,Medium,NPK,Drip,150-180 days,25-30 tons/acre,September
+2,Winter,Garden,23,80,55,Carrot,Loamy,Medium,NPK,Sprinkler,90-100 days,12-15 tons/acre,October
+2,Winter,Garden,22,75,50,Beetroot,Loamy,Medium,NPK,Sprinkler,90-100 days,10-12 tons/acre,October
+
+2,Winter,LargeLand,26,110,55,Wheat,Black,Medium,Urea + DAP,Sprinkler,120-140 days,18-22 quintal/acre,November
+2,Winter,LargeLand,25,100,60,Mustard,Red,Low,DAP,Rainfed,90-100 days,8-10 quintal/acre,October
+2,Winter,LargeLand,24,90,60,Pulses,Loamy,Low,DAP,Rainfed,90-100 days,6-8 quintal/acre,October
